@@ -1,0 +1,6 @@
+* https://www.amf-france.org/en/news-publications/depth/covid-19
+* https://opencovid.care
+* https://codevirusshs.wixsite.com/website et https://codevirusshs.wixsite.com/website/appel
+* Enquête psycho : https://t.co/0Rg19b8ADp?amp=1
+* https://confinements.hypotheses.org/
+* ERSA Covi-forum : https://ersa.org/2020/03/19/covid-19-forum-submit-your-ongoing-research-now/
