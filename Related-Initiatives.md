@@ -6,3 +6,4 @@
 * ERSA Covi-forum : https://ersa.org/2020/03/19/covid-19-forum-submit-your-ongoing-research-now/
 * https://github.com/natematias/covid-19-social-science-research
 * https://github.com/CDCgov/SARS-CoV-2_Sequencing
+* https://codevirusshs.wixsite.com/website
