@@ -7,4 +7,4 @@
 * https://github.com/natematias/covid-19-social-science-research
 * https://github.com/CDCgov/SARS-CoV-2_Sequencing
 * portail appels et projets UE: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/covid-19
-
+* covidbase: https://covidbase.com/7d1a6f8ef0b9434b87e68cbe05d8a9d6?v=1d23e01e433147edb0ee7b49474734eb
